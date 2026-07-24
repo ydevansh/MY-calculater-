@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Calculator</title>
+    <link rel="stylesheet" href="calc.css" type="text/css">
+</head>
+<body>
+    <main class="page-shell">
+        <section class="hero-panel" aria-labelledby="hero-title">
+            <h1 id="hero-title">Smart Calculator</h1>
+            <p class="hero-copy">Perform fast, accurate calculations in a clean, responsive interface built for everyday use.</p>
+
+            <div class="hero-actions">
+                <button class="cta-button" type="button" data-scroll-target="#calculator-card">Try Calculator</button>
+            </div>
+        </section>
+
+        <section class="calculator-wrap" aria-label="Calculator">
+            <div class="calculator-card" id="calculator-card">
+                <div class="display" aria-live="polite">
+                    <div class="display-expression" data-expression>0</div>
+                    <div class="display-value" data-display>0</div>
+                </div>
+
+                <div class="keypad" role="group" aria-label="Calculator keys">
+                    <button type="button" class="calc-btn calc-btn--memory" data-action="clear">C</button>
+                    <button type="button" class="calc-btn calc-btn--memory" data-action="percent">%</button>
+                    <button type="button" class="calc-btn calc-btn--memory" data-action="memory-add">M+</button>
+                    <button type="button" class="calc-btn calc-btn--memory" data-action="memory-subtract">M-</button>
+
+                    <button type="button" class="calc-btn calc-btn--number" data-value="7">7</button>
+                    <button type="button" class="calc-btn calc-btn--number" data-value="8">8</button>
+                    <button type="button" class="calc-btn calc-btn--number" data-value="9">9</button>
+                    <button type="button" class="calc-btn calc-btn--operator" data-value="/">÷</button>
+
+                    <button type="button" class="calc-btn calc-btn--number" data-value="4">4</button>
+                    <button type="button" class="calc-btn calc-btn--number" data-value="5">5</button>
+                    <button type="button" class="calc-btn calc-btn--number" data-value="6">6</button>
+                    <button type="button" class="calc-btn calc-btn--operator" data-value="*">×</button>
+
+                    <button type="button" class="calc-btn calc-btn--number" data-value="1">1</button>
+                    <button type="button" class="calc-btn calc-btn--number" data-value="2">2</button>
+                    <button type="button" class="calc-btn calc-btn--number" data-value="3">3</button>
+                    <button type="button" class="calc-btn calc-btn--operator" data-value="-">−</button>
+
+                    <button type="button" class="calc-btn calc-btn--number calc-btn--wide" data-value="0">0</button>
+                    <button type="button" class="calc-btn calc-btn--number" data-value=".">.</button>
+                    <button type="button" class="calc-btn calc-btn--operator" data-value="+">+</button>
+                    <button type="button" class="calc-btn calc-btn--equals" data-action="equals">=</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="calc.js"></script>
+</body>
+</html>
